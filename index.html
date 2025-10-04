@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>slider</title>
+  </head>
+  <body class="h-screen w-full">
+    <div class="slider relative h-full">
+      <div
+        class="slide current bg-[url(../img/photo-1463453091185-61582044d556.jpg)] bg-cover absolute h-full w-full"
+      >
+        <div
+          class="content bg-[#e5ebf3cc] absolute bottom-20 left-[1px] w-[600px] p-8"
+        >
+          <h1>Slide One</h1>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis
+            autem aliquam itaque libero delectus temporibus?
+          </p>
+        </div>
+      </div>
+      <div
+        class="slide h-full w-full bg-[url(../img/photo-1469334031218-e382a71b716b.jpg)] bg-cover absolute"
+      >
+        <div
+          class="content bg-[#e5ebf3cc] absolute bottom-20 left-[1px] w-[600px] p-8"
+        >
+          <h1 class="font-serif font-bold">Slide Two</h1>
+          <p class="wrap-break-word text-wrap">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis
+            autem aliquam itaque libero delectus temporibus?
+          </p>
+        </div>
+      </div>
+      <div
+        class="slide h-full w-full bg-[url(../img/photo-1471565661762-b9dfae862dbe.jpg)] bg-cover absolute"
+      >
+        <div
+          class="content bg-[#e5ebf3cc] absolute bottom-20 left-[1px] w-[600px] p-8"
+        >
+          <h1>Slide Three</h1>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis
+            autem aliquam itaque libero delectus temporibus?
+          </p>
+        </div>
+      </div>
+      <div
+        class="slide h-full w-full bg-[url(../img/photo-1500917293891-ef795e70e1f6.jpg)] bg-cover absolute"
+      >
+        <div
+          class="content bg-[#e5ebf3cc] absolute bottom-20 left-[1px] w-[600px] p-8"
+        >
+          <h1>Slide Four</h1>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis
+            autem aliquam itaque libero delectus temporibus?
+          </p>
+        </div>
+      </div>
+      <div
+        class="slide h-full w-full bg-[url(../img/photo-1501196354995-cbb51c65aaea.jpg)] bg-cover absolute"
+      >
+        <div
+          class="content bg-[#e5ebf3cc] absolute bottom-20 left-[1px] w-[600px] p-8"
+        >
+          <h1>Slide Five</h1>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis
+            autem aliquam itaque libero delectus temporibus?
+          </p>
+        </div>
+      </div>
+      <div
+        class="slide h-full w-full bg-[url(../img/photo-1501196354995-cbb51c65aaea.jpg)] bg-cover absolute"
+      >
+        <div
+          class="content bg-[#e5ebf3cc] absolute bottom-20 left-[1px] w-[600px] p-8"
+        >
+          <h1>Slide Six</h1>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis
+            autem aliquam itaque libero delectus temporibus?
+          </p>
+        </div>
+      </div>
+      <section>
+        <button
+          id="next"
+          class="absolute bottom-80 right-5 border-2 border-white p-3 rounded-4xl group hover:bg-white"
+        >
+          <svg
+            width="20px"
+            height="20px"
+            viewBox="0 0 48 48"
+            version="1"
+            xmlns="http://www.w3.org/2000/svg"
+            enable-background="new 0 0 48 48"
+          >
+            <polygon
+              class="group-hover:fill-black"
+              fill="#ffffff"
+              points="17.1,5 14,8.1 29.9,24 14,39.9 17.1,43 36,24"
+            />
+          </svg>
+        </button>
+        <button
+          id="prev"
+          class="absolute bottom-80 left-5 border-2 border-white p-3 rounded-4xl group hover:bg-white"
+        >
+          <svg
+            width="20px"
+            height="20px"
+            viewBox="0 0 48 48"
+            version="1"
+            xmlns="http://www.w3.org/2000/svg"
+            enable-background="new 0 0 48 48"
+          >
+            <polygon
+              class="group-hover:fill-black"
+              fill="#ffffff"
+              points="30.9,43 34,39.9 18.1,24 34,8.1 30.9,5 12,24"
+            />
+          </svg>
+        </button>
+      </section>
+    </div>
+    <div id="app"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
